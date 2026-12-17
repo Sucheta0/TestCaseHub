@@ -181,7 +181,25 @@ Code0, the VS Code development assistant, was used during development to support
 
 Code suggestions were reviewed against the actual project files. Application behaviour was independently checked by running the frontend and backend, testing authentication, and verifying test case persistence.
 
+
 ## Screenshots and Demo
+
+### Login Page
+![TestCaseHub Login](docs/screenshots/login.png)
+
+### Dashboard
+![TestCaseHub Dashboard](docs/screenshots/dashboard1.png)
+![TestCaseHub Dashboard](docs/screenshots/dashboard2.png)
+
+### Create Test Case
+![Create Test Case](docs/screenshots/create-test-case1.png)
+![Create Test Case](docs/screenshots/create-test-case2.png)
+
+
+**GitHub Repository:** https://github.com/Sucheta0/TestCaseHub
+
+**Demo:** Run locally using the installation instructions above.
+
 
 Add screenshots of:
 
