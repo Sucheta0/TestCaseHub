@@ -39,3 +39,32 @@
 - The frontend form does not yet expose all fields supported by the database schema.
 
 **Outcome:** Developed an understanding of the complete frontend-to-database workflow and identified practical improvements involving validation, configuration, error handling and maintainability.
+
+## Activity 3 – Backend Validation and Security Review
+
+**Objective:** Review the backend implementation to identify validation gaps, authentication issues, error-handling problems and potential security improvements.
+
+**How Code0 was used:**
+
+I used Code0 to inspect the backend JavaScript files, including the authentication controller, authentication middleware, user model, test case model, test case controller and server configuration.
+
+I asked Code0 to review the existing backend implementation and identify areas requiring improvement.
+
+**What Code0 helped identify:**
+
+- Input validation requirements for user registration and login.
+- Password hashing and authentication checks.
+- Missing authentication protection on test case API routes.
+- Missing user ownership checks for test case records.
+- Opportunities to improve email validation and error handling.
+- Additional security considerations such as login rate limiting.
+
+**Independent verification:**
+
+I reviewed the actual backend files and compared Code0's findings against the implementation. I then updated the test case routes to use authentication middleware, introduced user-specific ownership in test case operations and verified the application's login and test case workflows.
+
+**Outcome:**
+
+The review helped identify important backend security and validation gaps. It improved my understanding of authentication middleware, protected APIs, database ownership and the importance of independently validating AI-generated recommendations.
+
+**My learning:** Code0 was useful for identifying potential issues, but its suggestions needed to be checked against the actual source code and application behaviour before implementation.
