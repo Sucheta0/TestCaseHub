@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = import.meta.env.VITE_API_URL;
 const AUTH_URL = `${API_BASE}/auth`;
 const TEST_CASE_URL = `${API_BASE}/test-cases`;
 
